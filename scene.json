@@ -1,0 +1,29 @@
+{
+  "ecs7": true,
+  "runtimeVersion": "7",
+  "display": {
+    "title": "HYDRA: Curse of Regrowth",
+    "description": "Sever. Absorb. End the curse. A hydra boss fight: every head you cut grows back as two, unless you seal the stump with another head's element. Solo recommended, experimental co-op.",
+    "navmapThumbnail": "assets/images/hydra_threeq_title_1280x720.jpg"
+  },
+  "owner": "",
+  "contact": { "name": "kimukuk03", "email": "" },
+  "main": "bin/index.js",
+  "tags": ["game"],
+  "scene": {
+    "parcels": ["0,0", "0,1", "0,2", "1,0", "1,1", "1,2", "2,0", "2,1", "2,2"],
+    "base": "0,0"
+  },
+  "spawnPoints": [
+    {
+      "name": "Altar",
+      "default": true,
+      "position": { "x": [22, 26], "y": [0, 0], "z": [6, 8] },
+      "cameraTarget": { "x": 24, "y": 7, "z": 27 }
+    }
+  ],
+  "requiredPermissions": ["ALLOW_TO_MOVE_PLAYER_INSIDE_SCENE", "ALLOW_TO_TRIGGER_AVATAR_EMOTE"],
+  "featureToggles": {},
+  "worldConfiguration": { "name": "rgl30.dcl.eth" },
+  "skyboxConfig": { "fixedTime": 75600 }
+}

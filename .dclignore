@@ -1,0 +1,50 @@
+# Only bin/index.js, main.crdt, scene.json and assets/ are the deployed scene.
+.*
+node_modules
+src
+modeling
+design
+docs
+references
+backup
+export
+dist
+NVIDIA Corporation
+
+# project and documentation files
+package.json
+package-lock.json
+yarn-lock.json
+tsconfig.json
+tslint.json
+build.json
+skills-lock.json
+Dockerfile
+LICENSE
+*.md
+*.mdc
+*.ts
+*.tsx
+bin/*.map
+
+# source and work files, wherever they lie
+*.blend
+*.blend1
+*.fbx
+*.psd
+*.xcf
+*.wav
+*.py
+*.pyc
+__pycache__
+*.ps1
+*.zip
+*.rar
+*.log
+*.bak
+*.composite.bak
+*.crdt.bak
+*.orig
+*.tmp
+Thumbs.db
+desktop.ini

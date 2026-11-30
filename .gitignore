@@ -1,0 +1,37 @@
+# build output and dependencies
+bin/
+node_modules/
+*.log
+*.tmp
+__pycache__/
+*.pyc
+
+# secrets (never in the repository)
+.env
+.env.*
+*.pem
+*.key
+
+# editor, OS and agent files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.agents/
+.claude/
+.mcp.json
+skills-lock.json
+AGENTS.md
+CLAUDE.md
+AGENT_BRIEF*.md
+NVIDIA Corporation/
+
+# local work files: test drivers, design notes, renders, Blender sources, submission notes
+.tools/
+design/
+modeling/renders/
+modeling/sources/
+*.blend1
+SUBMISSION.md
+ITCH_PAGE.md

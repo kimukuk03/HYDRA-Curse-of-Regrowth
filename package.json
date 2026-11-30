@@ -1,0 +1,30 @@
+{
+  "name": "hydra-curse-of-regrowth",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": "kimukuk03",
+  "private": true,
+  "description": "HYDRA: Curse of Regrowth - a hydra boss fight (Decentraland SDK7), solo recommended, experimental co-op",
+  "scripts": {
+    "start": "sdk-commands start",
+    "build": "sdk-commands build",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@dcl/js-runtime": "7.35.0",
+    "@dcl/sdk": "7.35.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=6.0.0"
+  },
+  "prettier": {
+    "semi": false,
+    "singleQuote": true,
+    "printWidth": 140,
+    "trailingComma": "none"
+  },
+  "overrides": {
+    "protobufjs@<7.6.3": "^7.6.6"
+  }
+}

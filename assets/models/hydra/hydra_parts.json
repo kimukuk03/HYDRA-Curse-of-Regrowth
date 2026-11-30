@@ -1,0 +1,693 @@
+{
+ "hydra_neck_fire": {
+  "triangles": 238,
+  "material": "HydraSkin",
+  "bytes": 76184,
+  "dclMin": [
+   -1.041,
+   -0.94,
+   -0.27
+  ],
+  "dclMax": [
+   1.041,
+   1.95,
+   1.14
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_neck_ice": {
+  "triangles": 216,
+  "material": "HydraSkin",
+  "bytes": 76308,
+  "dclMin": [
+   -1.05,
+   -0.94,
+   -0.27
+  ],
+  "dclMax": [
+   1.05,
+   2.05,
+   1.14
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_neck_lightning": {
+  "triangles": 246,
+  "material": "HydraSkin",
+  "bytes": 76804,
+  "dclMin": [
+   -1.041,
+   -0.94,
+   -0.27
+  ],
+  "dclMax": [
+   1.041,
+   2,
+   1.14
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_neck_char": {
+  "triangles": 200,
+  "material": "HydraSkin",
+  "bytes": 74676,
+  "dclMin": [
+   -1.041,
+   -0.94,
+   -0.27
+  ],
+  "dclMax": [
+   1.041,
+   1.2,
+   1.14
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_head_fire": {
+  "triangles": 1710,
+  "material": "HydraSkin",
+  "bytes": 138868,
+  "dclMin": [
+   -1.75,
+   -1.122,
+   -2.5
+  ],
+  "dclMax": [
+   1.75,
+   2.4,
+   3.04
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_jaw_fire": {
+  "triangles": 637,
+  "material": "HydraSkin",
+  "bytes": 90228,
+  "dclMin": [
+   -1.087,
+   -1.05,
+   -0.43
+  ],
+  "dclMax": [
+   1.087,
+   0.794,
+   2.446
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_ring_fire": {
+  "triangles": 224,
+  "material": "HydraPalette",
+  "bytes": 15780,
+  "dclMin": [
+   -1.053,
+   -1.053,
+   -0.053
+  ],
+  "dclMax": [
+   1.053,
+   1.053,
+   0.053
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_head_ice": {
+  "triangles": 1393,
+  "material": "HydraSkin",
+  "bytes": 134100,
+  "dclMin": [
+   -1.45,
+   -0.968,
+   -1.475
+  ],
+  "dclMax": [
+   1.45,
+   2.106,
+   3.7
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_jaw_ice": {
+  "triangles": 591,
+  "material": "HydraSkin",
+  "bytes": 88956,
+  "dclMin": [
+   -0.55,
+   -1.15,
+   -0.485
+  ],
+  "dclMax": [
+   0.55,
+   0.67,
+   2.979
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_ring_ice": {
+  "triangles": 224,
+  "material": "HydraPalette",
+  "bytes": 15780,
+  "dclMin": [
+   -1.053,
+   -1.053,
+   -0.053
+  ],
+  "dclMax": [
+   1.053,
+   1.053,
+   0.053
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_head_lightning": {
+  "triangles": 1630,
+  "material": "HydraSkin",
+  "bytes": 141008,
+  "dclMin": [
+   -2.05,
+   -1.073,
+   -1.75
+  ],
+  "dclMax": [
+   2.05,
+   2.5,
+   3.34
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_jaw_lightning": {
+  "triangles": 629,
+  "material": "HydraSkin",
+  "bytes": 89856,
+  "dclMin": [
+   -0.9,
+   -1,
+   -0.455
+  ],
+  "dclMax": [
+   0.9,
+   0.732,
+   2.688
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_ring_lightning": {
+  "triangles": 224,
+  "material": "HydraPalette",
+  "bytes": 15792,
+  "dclMin": [
+   -1.053,
+   -1.053,
+   -0.053
+  ],
+  "dclMax": [
+   1.053,
+   1.053,
+   0.053
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_body": {
+  "triangles": 8021,
+  "material": "HydraSkin",
+  "bytes": 476332,
+  "dclMin": [
+   -4.866,
+   0.291,
+   -6.115
+  ],
+  "dclMax": [
+   4.736,
+   8.213,
+   7.15
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_tailseg": {
+  "triangles": 190,
+  "material": "HydraSkin",
+  "bytes": 73168,
+  "dclMin": [
+   -1.06,
+   -1.06,
+   -0.12
+  ],
+  "dclMax": [
+   1.06,
+   2.2,
+   1.1
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_tailtip": {
+  "triangles": 196,
+  "material": "HydraSkin",
+  "bytes": 70468,
+  "dclMin": [
+   -2.6,
+   -1,
+   -0.1
+  ],
+  "dclMax": [
+   2.6,
+   1.9,
+   1.25
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_leg_fl": {
+  "triangles": 625,
+  "material": "HydraSkin",
+  "bytes": 95420,
+  "dclMin": [
+   1.826,
+   -0.058,
+   1.575
+  ],
+  "dclMax": [
+   5.36,
+   5,
+   6.5
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_leg_fr": {
+  "triangles": 625,
+  "material": "HydraSkin",
+  "bytes": 95416,
+  "dclMin": [
+   -5.36,
+   -0.058,
+   1.575
+  ],
+  "dclMax": [
+   -1.826,
+   5,
+   6.5
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_leg_bl": {
+  "triangles": 625,
+  "material": "HydraSkin",
+  "bytes": 96200,
+  "dclMin": [
+   1.467,
+   -0.067,
+   -4.83
+  ],
+  "dclMax": [
+   5.402,
+   5.585,
+   0.2
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_leg_br": {
+  "triangles": 625,
+  "material": "HydraSkin",
+  "bytes": 96200,
+  "dclMin": [
+   -5.402,
+   -0.067,
+   -4.83
+  ],
+  "dclMax": [
+   -1.467,
+   5.585,
+   0.2
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_wound_fire": {
+  "triangles": 164,
+  "material": "HydraPalette",
+  "bytes": 20412,
+  "dclMin": [
+   -0.766,
+   0.643,
+   -0.88
+  ],
+  "dclMax": [
+   0.766,
+   1.23,
+   0.9
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_icon_fire": {
+  "triangles": 60,
+  "material": "HydraPalette",
+  "bytes": 7044,
+  "dclMin": [
+   -0.76,
+   -1.05,
+   -0.18
+  ],
+  "dclMax": [
+   0.78,
+   1.35,
+   0.18
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_wound_ice": {
+  "triangles": 164,
+  "material": "HydraPalette",
+  "bytes": 20408,
+  "dclMin": [
+   -0.766,
+   0.643,
+   -0.88
+  ],
+  "dclMax": [
+   0.766,
+   1.23,
+   0.9
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_icon_ice": {
+  "triangles": 80,
+  "material": "HydraPalette",
+  "bytes": 8240,
+  "dclMin": [
+   -0.95,
+   -1.2,
+   -0.18
+  ],
+  "dclMax": [
+   0.95,
+   1.25,
+   0.18
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_wound_lightning": {
+  "triangles": 164,
+  "material": "HydraPalette",
+  "bytes": 20420,
+  "dclMin": [
+   -0.766,
+   0.643,
+   -0.88
+  ],
+  "dclMax": [
+   0.766,
+   1.23,
+   0.9
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_icon_lightning": {
+  "triangles": 28,
+  "material": "HydraPalette",
+  "bytes": 5424,
+  "dclMin": [
+   -0.6,
+   -1.25,
+   -0.12
+  ],
+  "dclMax": [
+   0.62,
+   1.25,
+   0.12
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_cap_flesh": {
+  "triangles": 85,
+  "material": "HydraPalette",
+  "bytes": 11072,
+  "dclMin": [
+   -1.141,
+   -1.2,
+   -0.6
+  ],
+  "dclMax": [
+   1.141,
+   1.2,
+   0.95
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_cap_char": {
+  "triangles": 85,
+  "material": "HydraPalette",
+  "bytes": 11068,
+  "dclMin": [
+   -1.141,
+   -1.2,
+   -0.6
+  ],
+  "dclMax": [
+   1.141,
+   1.2,
+   0.95
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_heart": {
+  "triangles": 318,
+  "material": "HydraPalette",
+  "bytes": 26848,
+  "dclMin": [
+   -1.05,
+   -1.25,
+   -0.876
+  ],
+  "dclMax": [
+   1.009,
+   1.306,
+   0.901
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "hydra_neck_hard": {
+  "triangles": 250,
+  "material": "HydraSkin",
+  "bytes": 76672,
+  "dclMin": [
+   -1.17,
+   -0.94,
+   -0.27
+  ],
+  "dclMax": [
+   1.17,
+   1.32,
+   1.14
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_headsleep_fire": {
+  "triangles": 2331,
+  "material": "HydraSkin",
+  "bytes": 165968,
+  "dclMin": [
+   -1.75,
+   -1.37,
+   -2.5
+  ],
+  "dclMax": [
+   1.75,
+   2.4,
+   3.04
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_headsleep_ice": {
+  "triangles": 1968,
+  "material": "HydraSkin",
+  "bytes": 160248,
+  "dclMin": [
+   -1.45,
+   -1.47,
+   -1.475
+  ],
+  "dclMax": [
+   1.45,
+   2.106,
+   3.7
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_headsleep_lightning": {
+  "triangles": 2243,
+  "material": "HydraSkin",
+  "bytes": 167292,
+  "dclMin": [
+   -2.05,
+   -1.32,
+   -1.75
+  ],
+  "dclMax": [
+   2.05,
+   2.5,
+   3.34
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 3
+ },
+ "hydra_spineglow": {
+  "triangles": 160,
+  "material": "HydraPalette",
+  "bytes": 20000,
+  "dclMin": [
+   -0.47,
+   3.647,
+   -4.79
+  ],
+  "dclMax": [
+   0.47,
+   6.354,
+   4.21
+  ],
+  "nodeTransforms": [
+   {}
+  ],
+  "materials": 1,
+  "images": 2
+ },
+ "_axes": "DCL local: +Z = along the part / head forward, +Y = dorsal (up), +X = right. Jaw opens with +X rotation.",
+ "_jawHinge_dcl": [
+  0.0,
+  -0.3199999928474426,
+  0.44999998807907104
+ ],
+ "_tailBase_dcl": [
+  0.0,
+  1.2999999523162842,
+  -5.599999904632568
+ ]
+}
